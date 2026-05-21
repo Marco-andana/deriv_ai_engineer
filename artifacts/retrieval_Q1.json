@@ -1,0 +1,27 @@
+{
+    "query_id": "Q1",
+    "question": "What happens if I lose my authenticator app?",
+    "top_k": [
+        {
+            "rank": 1,
+            "chunk_id": "1",
+            "doc_title": "Password reset and account recovery",
+            "score": 1.0238057374954224,
+            "chunk_text": "If a user forgets their password, they can request a reset email from the login page.\nReset links expire after 30 minutes.\nFor security reasons, support agents cannot see or manually reveal user passwords.\nIf two-factor authentication is enabled and the user lost access to their authenticator app, backup codes can be used.\nIf backup codes are unavailable, the user must complete identity verification before 2FA can be reset."
+        },
+        {
+            "rank": 2,
+            "chunk_id": "3",
+            "doc_title": "Document verification requirements",
+            "score": 1.598274827003479,
+            "chunk_text": "Proof of identity documents must be valid and unexpired.\nProof of address documents must show the user's full name, address, and issue date.\nUtility bills older than 6 months are not accepted.\nBank statements older than 3 months are not accepted.\nImages must be clear, uncropped, and readable."
+        },
+        {
+            "rank": 3,
+            "chunk_id": "2",
+            "doc_title": "Cash withdrawal processing",
+            "score": 1.6233052015304565,
+            "chunk_text": "Withdrawal requests submitted before 17:00 UTC are usually reviewed on the same business day.\nBank withdrawals may take 1 to 3 business days after approval.\nE-wallet withdrawals are typically processed within 4 hours after approval.\nIf an account is under compliance review, withdrawals remain pending until the review is completed.\nUsers can check the withdrawal status from the cashier history page."
+        }
+    ]
+}

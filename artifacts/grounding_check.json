@@ -1,0 +1,14 @@
+{
+    "query_id": "Q1",
+    "is_fully_grounded": false,
+    "total_sentences": 1,
+    "grounded_sentences": 0,
+    "sentences_details": [
+        {
+            "raw_sentence": "If two-factor authentication is enabled and you lost access to your authenticator app, backup codes can be used",
+            "clean_text_checked": "If two-factor authentication is enabled and you lost access to your authenticator app, backup codes can be used",
+            "is_grounded": false,
+            "matched_chunk_id": null
+        }
+    ]
+}

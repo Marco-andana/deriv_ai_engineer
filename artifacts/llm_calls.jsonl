@@ -1,0 +1,1 @@
+{"stage": "generation", "query_id": "Q1", "timestamp": "2026-05-21T07:20:16.066682+00:00", "provider": "ollama", "model": "llama3.1:8b", "prompt_hash": "63738efb42a6852b440ff1c3bafa520a66fd2a52066ebb48504723b5e57e71f1", "input_artifacts": ["artifacts/retrieval_Q1.json"], "output_artifact": "artifacts/generation_Q1.json"}

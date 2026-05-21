@@ -1,0 +1,11 @@
+{
+    "query_id": "Q1",
+    "answer_label": "grounded_answer",
+    "answer": "If two-factor authentication is enabled and you lost access to your authenticator app, backup codes can be used. [Password reset and account recovery §chunk_1]",
+    "citations": [
+        "[Password reset and account recovery §chunk_1]"
+    ],
+    "used_chunk_ids": [
+        "chunk_1"
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "query_id": "Q1",
+    "answer_label": "grounded_answer",
+    "answer": "You can use backup codes to regain access. If backup codes are unavailable, you must complete identity verification before two-factor authentication (2FA) can be reset.",
+    "citations": [
+        "Password reset and account recovery \u00a71"
+    ],
+    "used_chunk_ids": [
+        "1"
+    ]
+}

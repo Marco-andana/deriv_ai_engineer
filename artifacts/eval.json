@@ -1,0 +1,54 @@
+{
+    "summary": {
+        "top3_hit_rate": 0.67,
+        "total_queries": 3,
+        "hits": 1,
+        "partial_hits": 1,
+        "misses": 1
+    },
+    "evaluations": [
+        {
+            "query_id": "Q1",
+            "expected_doc_titles": [
+                "Cash withdrawal processing"
+            ],
+            "retrieved_doc_titles_top3": [
+                "Cash withdrawal processing",
+                "Demo account behaviour",
+                "Fee structure"
+            ],
+            "retrieval_status": "hit",
+            "matched_expected_title": true,
+            "explanation": "All expected titles found in top 3"
+        },
+        {
+            "query_id": "Q2",
+            "expected_doc_titles": [
+                "Password reset",
+                "2FA setup"
+            ],
+            "retrieved_doc_titles_top3": [
+                "Password reset",
+                "Login issues",
+                "General Security"
+            ],
+            "retrieval_status": "partial_hit",
+            "matched_expected_title": true,
+            "explanation": "Found 1 out of 2 expected titles in top 3"
+        },
+        {
+            "query_id": "Q3",
+            "expected_doc_titles": [
+                "Account deletion"
+            ],
+            "retrieved_doc_titles_top3": [
+                "Billing history",
+                "Refund policy",
+                "Contact support"
+            ],
+            "retrieval_status": "miss",
+            "matched_expected_title": false,
+            "explanation": "No expected titles found in top 3"
+        }
+    ]
+}
